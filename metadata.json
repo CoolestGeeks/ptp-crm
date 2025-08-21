@@ -1,0 +1,5 @@
+{
+  "name": "Project Management & Team Collaboration",
+  "description": "A project management and team collaboration tool inspired by the UX patterns of leading platforms, designed for clarity, focus, and efficiency. It features multiple project views like List and Kanban boards, and incorporates AI-powered task suggestions.",
+  "requestFramePermissions": []
+}

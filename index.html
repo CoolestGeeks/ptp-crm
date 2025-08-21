@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PTP Holdings - Project Management & Team Collaboration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Vazirmatn', 'sans-serif'],
+            },
+            colors: {
+              // Material Design Primary Colors
+              'primary': '#6750a4',
+              'primary-container': '#eaddff',
+              'on-primary': '#ffffff',
+              'on-primary-container': '#21005d',
+              
+              // Material Design Secondary Colors
+              'secondary': '#625b71',
+              'secondary-container': '#e8def8',
+              'on-secondary': '#ffffff',
+              'on-secondary-container': '#1d192b',
+              
+              // Material Design Surface Colors
+              'surface-0': '#fafafa',
+              'surface-1': '#f5f5f5',
+              'surface-2': '#eeeeee',
+              'surface-3': '#e0e0e0',
+              'surface-4': '#bdbdbd',
+              'surface-5': '#9e9e9e',
+              
+              // Material Design Text Colors
+              'on-surface': '#1c1b1f',
+              'on-surface-variant': '#49454f',
+              
+              // Material Design Error Colors
+              'error': '#ba1a1a',
+              'error-container': '#ffdad6',
+              'on-error': '#ffffff',
+              'on-error-container': '#410002',
+              
+              // Material Design Outline Colors
+              'outline': '#79747e',
+              'outline-variant': '#cac4d0',
+              
+              // Status Colors
+              'status-todo': '#64748B',
+              'status-inprogress': '#3B82F6',
+              'status-done': '#16A34A',
+              'status-backlog': '#F97316',
+              'priority-low': '#22C55E',
+              'priority-medium': '#EAB308',
+              'priority-high': '#F97316',
+              'priority-urgent': '#EF4444',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @keyframes slide-in-left {
+        from { transform: translateX(-100%); }
+        to { transform: translateX(0); }
+      }
+      @keyframes slide-out-left {
+        from { transform: translateX(0); }
+        to { transform: translateX(-100%); }
+      }
+      .animate-slide-in-left {
+        animation: slide-in-left 0.3s ease-out forwards;
+      }
+      .animate-slide-out-left {
+        animation: slide-out-left 0.3s ease-out forwards;
+      }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.1.1",
+    "react-dom": "https://esm.sh/react-dom@19.1.1",
+    "react-dom/client": "https://esm.sh/react-dom@19.1.1/client",
+    "react/jsx-runtime": "https://esm.sh/react@19.1.1/jsx-runtime",
+    "react/jsx-dev-runtime": "https://esm.sh/react@19.1.1/jsx-dev-runtime",
+    "@google/genai": "https://esm.sh/@google/genai@1.15.0",
+    "lucide-react": "https://esm.sh/lucide-react@0.540.0",
+    "@dnd-kit/utilities": "https://esm.sh/@dnd-kit/utilities@3.2.2",
+    "@dnd-kit/sortable": "https://esm.sh/@dnd-kit/sortable@10.0.0",
+    "@dnd-kit/core": "https://esm.sh/@dnd-kit/core@6.3.1",
+    "./": "./",
+    "../": "../"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
